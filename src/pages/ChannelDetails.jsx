@@ -12,63 +12,48 @@ import { Helmet, HelmetProvider } from "react-helmet-async";
 const ChannelDetails = () => {
   const { channelId } = useParams();
   const { fetchData, convertNumber } = useYoutubeContext();
-  const [channelDetail, setChannelDetail] = useState([]);
+  const [channelDetail, setChannelDetail] = useState(null);
   const [videos, setVideos] = useState([]);
   const [loading, setLoading] = useState(true);
-
-  // In the useEffect, update the fetchData calls:
-
-  // In pages/ChannelDetails.jsx, update the useEffect:
 
   useEffect(() => {
     window.scrollTo(0, 0);
 
-    // If channelId contains @, fetch by handle, otherwise use as ID
     const fetchChannelData = async () => {
       setLoading(true);
+      setChannelDetail(null);
 
-      // Fetch channel details (fetchData handles @ automatically)
       const channelData = await fetchData(channelId, "channels");
-      setChannelDetail(channelData?.items[0]);
+      const item = channelData?.items?.[0] || null;
+      setChannelDetail(item);
 
-      // Get the actual channel ID for fetching videos
-      let actualChannelId = channelId;
-      if (channelId.includes("@")) {
-        // We need to resolve it first - fetchData will do this internally
-        // But for videos, we need the resolved ID
-        const resolvedData = await fetchData(channelId, "channels");
-        actualChannelId = resolvedData?.items[0]?.id;
-      }
-
-      // Fetch channel videos
-      const videosData = await fetchData(
-        actualChannelId || channelId,
-        "channelVideos"
-      );
+      const actualChannelId = item?.id || channelId;
+      const videosData = await fetchData(actualChannelId, "channelVideos");
       setVideos(videosData?.items || []);
       setLoading(false);
     };
 
     fetchChannelData();
   }, [channelId]);
-  // const {
-  //   brandingSettings: { image },
-  //   snippet: { title, customUrl, thumbnails },
-  //   statistics: { subscriberCount, videoCount },
-  // } = channelDetail;
+
+  const handle =
+    channelDetail?.snippet?.customUrl ||
+    (channelId?.startsWith("@") ? channelId : "");
+  const subscriberCount = channelDetail?.statistics?.subscriberCount;
+  const videoCount = channelDetail?.statistics?.videoCount;
 
   return (
     <HelmetProvider>
       <div className="text-white">
         <Helmet>
-          <title>{`${channelDetail?.snippet?.title} - YouTube`}</title>
+          <title>{`${channelDetail?.snippet?.title || "Channel"} - YouTube`}</title>
         </Helmet>
 
         <div className="flex flex-col md:flex-row items-center py-3 px-2 sm:px-6 md:px-12 lg:px-20">
           {channelDetail?.snippet?.thumbnails?.default?.url ? (
             <img
-              src={channelDetail?.snippet?.thumbnails?.default?.url}
-              alt={channelDetail?.snippet?.title}
+              src={channelDetail.snippet.thumbnails.default.url}
+              alt={channelDetail.snippet.title}
               className="rounded-full h-[100px] w-[100px] md:w-[128px] md:h-[128px]"
             />
           ) : (
@@ -82,21 +67,27 @@ const ChannelDetails = () => {
               )}
             </h1>
 
-            <div className="flex text-gray-300 space-x-2 sm:space-x-3 md:space-x-4 text-[11px] sm:text-[13px] md:text-[16px]">
+            <div className="flex flex-col items-center md:items-start text-gray-300 space-y-1 text-[12px] sm:text-[13px] md:text-[15px]">
               <p>
-                {channelDetail?.snippet?.customUrl || (
-                  <Skeleton className="w-[70px]" />
+                {handle ? (
+                  handle.toLowerCase()
+                ) : (
+                  <Skeleton className="w-[120px]" />
                 )}
               </p>
               <p>
-                {convertNumber(
-                  parseInt(channelDetail?.statistics?.subscriberCount || 0)
-                )}{" "}
-                subscribers
+                {subscriberCount !== undefined ? (
+                  `${convertNumber(parseInt(subscriberCount, 10))} subscribers`
+                ) : (
+                  <Skeleton className="w-[100px]" />
+                )}
               </p>
               <p>
-                {convertNumber(channelDetail?.statistics?.videoCount) || 0}{" "}
-                videos
+                {videoCount !== undefined ? (
+                  `${convertNumber(parseInt(videoCount, 10))} videos`
+                ) : (
+                  <Skeleton className="w-[80px]" />
+                )}
               </p>
             </div>
           </div>
