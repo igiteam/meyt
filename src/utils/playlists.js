@@ -1,6 +1,61 @@
 // utils/playlists.js
 export const FEATURED_PLAYLISTS = [
   {
+    id: "PLb8oNKiUbnjGRXnClux3WFuCcd80CJ1Mj",
+    name: "@igiteam",
+    channel: "IGITeam",
+  },
+  {
+    id: "PLb8oNKiUbnjFTciA4gaSJ2w1PmcAfNo4Q",
+    name: "OperationFlashpoint",
+    channel: "IGITeam",
+  },
+  {
+    id: "PLb8oNKiUbnjEwIzLLV84OQ6fPwTdlEzZ6",
+    name: "igi1_ofp_ost",
+    channel: "IGITeam",
+  },
+  {
+    id: "PLb8oNKiUbnjG8I30C5crzYKxgkD4kO2NG",
+    name: "IGI2OPENMOHAA",
+    channel: "IGITeam",
+  },
+  {
+    id: "PLb8oNKiUbnjE_Qq8wj624D8QyUlibYWas",
+    name: "igi2_openmohaa_ost",
+    channel: "IGITeam",
+  },
+  {
+    id: "PLSOhjQ69tUQk",
+    name: "nvidia-gpus",
+    channel: "IGITeam",
+  },
+  {
+    id: "PLb8oNKiUbnjHErP6Rs6_E-AdCsXBGa3lV",
+    name: "mohpa",
+    channel: "IGITeam",
+  },
+  {
+    id: "PLb8oNKiUbnjEND8_OTtnawCQd_-i_LTLV",
+    name: "MOHPA-FULLMETALJACKET",
+    channel: "IGITeam",
+  },
+  {
+    id: "PLb8oNKiUbnjEug75t5V8XUR26jmoyjEvs",
+    name: "openjkdf2",
+    channel: "IGITeam",
+  },
+  {
+    id: "PLb8oNKiUbnjFtaXhabLk389XzQkUjxgaB",
+    name: "dmmm-hammer++",
+    channel: "IGITeam",
+  },
+  {
+    id: "PLb8oNKiUbnjGz8jWZ6vDXJ6lowbuoKVcx",
+    name: "controllers",
+    channel: "IGITeam",
+  },
+  {
     id: "PLb8oNKiUbnjGUc3_ec-BWBKfnYt3igEcd",
     name: "AVPClassic",
     channel: "IGITeam",
@@ -15,7 +70,6 @@ export const FEATURED_PLAYLISTS = [
     name: "codename47",
     channel: "IGITeam",
   },
-
   {
     id: "PLb8oNKiUbnjEMFUeRC6kttICm4rdqbBED",
     name: "cs1.6server-linux",
@@ -36,7 +90,6 @@ export const FEATURED_PLAYLISTS = [
     name: "DeltaForceBlackHawkDown",
     channel: "IGITeam",
   },
-
   {
     id: "PLb8oNKiUbnjGRZp6vAREIMTbxQK0bHdrH",
     name: "doom3",
@@ -52,7 +105,6 @@ export const FEATURED_PLAYLISTS = [
     name: "farcry1",
     channel: "IGITeam",
   },
-
   {
     id: "PLb8oNKiUbnjEvoX7Xs9qNfncnxlw6NUzG",
     name: "gamestick",
@@ -68,7 +120,6 @@ export const FEATURED_PLAYLISTS = [
     name: "HLAE ( Campath )",
     channel: "IGITeam",
   },
-
   {
     id: "PLb8oNKiUbnjGbvfVeg_X-tlTApBZJRqfd",
     name: "lego-spyrius",
@@ -109,7 +160,6 @@ export const FEATURED_PLAYLISTS = [
     name: "openjkdf2",
     channel: "IGITeam",
   },
-
   {
     id: "PLb8oNKiUbnjFWb0B0dfEO_vb9Fw7zmJzG",
     name: "q3radiant",
@@ -135,7 +185,6 @@ export const FEATURED_PLAYLISTS = [
     name: "swat3",
     channel: "IGITeam",
   },
-
   {
     id: "PLb8oNKiUbnjEyAEJ6hqmN4Wjd9KtFNeyD",
     name: "UE3",
