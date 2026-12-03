@@ -1,3 +1,22 @@
+# Google Search Console Verification (Netlify DNS)
+
+If your domain's nameservers (`NS`) are pointed to Netlify (e.g., via Namecheap), manage DNS records directly in Netlify rather than your registrar.
+
+## Steps
+
+1. Log in to **Netlify** and open your **Team Dashboard** (not an individual project's settings).
+2. Click **Domains** in the left sidebar and select your root domain (e.g., `macosxjs.com`).
+3. Scroll to **DNS records** and click **Add new record**.
+4. Enter the verification details:
+   * **Record type:** `TXT`
+   * **Name:** `meyt` *(Netlify automatically appends `.macosxjs.com`, creating `meyt.macosxjs.com`)*
+   * **Value:** `google-site-verification=ifTfYZUgXUE28jpXZn2lViYO_dlEZ5TEwEZJq2PjFgg`
+   * **TTL:** Default
+5. Save the record, wait a few minutes for propagation, and click **Verify** in Google Search Console.
+
+
+
+
 # Netlify CLI Deployment Guide
 
 ## Install Netlify CLI globally
