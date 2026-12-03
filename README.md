@@ -1,4 +1,8 @@
-# Google Search Console Verification (Netlify DNS)
+# meyt
+Simple Youtube clone focusing on video games
+
+
+## Google Search Console Verification (Netlify DNS)
 
 [https://search.google.com/search-console/welcome](https://search.google.com/search-console/welcome)
 
