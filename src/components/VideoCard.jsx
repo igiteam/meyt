@@ -48,9 +48,7 @@ const VideoCard = ({ video, preferredQuality = "maxres" }) => {
 
   // Get thumbnail with quality preference
   const thumbnails = snippet.thumbnails || {};
-  const thumbnailUrl =
-    getThumbnailUrl(thumbnails, preferredQuality) ||
-    "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.pond5.com%2Fyoutube-video-player-transparent-background-footage-279015961_iconl.jpeg&f=1&nofb=1&ipt=a6bb954cb2582c2769cf7a2b709900e713a5c47d4ca09a5fc540ed9e680dadcb";
+  const thumbnailUrl = getThumbnailUrl(thumbnails, preferredQuality) || "https://raw.githubusercontent.com/igiteam/meyt/refs/heads/main/youtube-thumbnail.png";
 
   const title = snippet.title || "Untitled Video";
   const channelTitle = snippet.channelTitle || "Unknown Channel";
