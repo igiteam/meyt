@@ -1,5 +1,12 @@
 # Google Search Console Verification (Netlify DNS)
 
+[https://search.google.com/search-console/welcome](https://search.google.com/search-console/welcome)
+
+## Why
+
+To verify ownership of `meyt.macosxjs.com` in Google Search Console so Google recognizes the subdomain as a verified, owned site (allowing direct links to open the site directly rather than redirecting through Google Search) and enables indexing and search reporting. 
+Because the domain's nameservers (`NS`) on Namecheap are pointed to Netlify, DNS records must be added in Netlify's DNS manager rather than at the registrar.
+
 If your domain's nameservers (`NS`) are pointed to Netlify (e.g., via Namecheap), manage DNS records directly in Netlify rather than your registrar.
 
 ## Steps
