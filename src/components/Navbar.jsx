@@ -9,7 +9,7 @@ const Navbar = () => {
       <Link to="/" className="flex-shrink-0">
         <div className="flex text-2xl sm:text-3xl md:text-5xl cursor-pointer">
           <img
-            src="https://raw.githubusercontent.com/igiteam/meyt/refs/heads/main/youtube-icon.png"
+            src="https://raw.githubusercontent.com/igiteam/meyt/refs/heads/main/youtube-logo-old.png"
             style={{ height: "28px", width: "auto" }}
             alt="YouTube Logo"
             className="sm:h-[32px] md:h-[36px]"
@@ -26,17 +26,17 @@ const Navbar = () => {
 
       {/* Right logo - external link with border radius */}
       <a
-        href="https://macosxjs.com/"
+        href="https://webassemblygames.macosxjs.com"
         target="_blank"
         rel="noopener noreferrer"
         className="flex-shrink-0 block transition-transform hover:scale-105 active:scale-95"
       >
         <div className="flex text-2xl sm:text-3xl md:text-5xl cursor-pointer overflow-hidden rounded-lg">
           <img
-            src="https://cdn.sdappnet.cloud/rtx/images/macosxjs.png"
+            src="https://raw.githubusercontent.com/igiteam/meyt/refs/heads/main/github-logo.jpg"
             style={{ height: "28px", width: "auto" }}
-            alt="macOSX JS"
-            title="Visit macOSX JS"
+            alt="Webassembly Games"
+            title="Visit Webassembly Games"
             className="sm:h-[32px] md:h-[36px]"
           />
         </div>
