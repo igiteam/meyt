@@ -1,5 +1,6 @@
 import React from "react";
 import { categories } from "../utils/constants";
+import StarredSidebar from "./StarredSidebar";
 import ChannelSidebar from "./ChannelSidebar";
 import PlaylistSidebar from "./PlaylistSidebar";
 import useYoutubeContext from "../hooks/useYoutubeContext";
@@ -35,6 +36,7 @@ const Categories = () => {
 
       {/* Followed Sections - Controlled spacing */}
       <div className="flex flex-col">
+        <StarredSidebar />
         <ChannelSidebar />
         <PlaylistSidebar />
       </div>
