@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { STARRED_PLAYLISTS } from "../utils/starred_playlists";
 import { FaList } from "react-icons/fa";
 
-const PlaylistSidebar = () => {
+const StarredSidebar = () => {
   return (
     <div className="px-2 md:px-3">
       <div className="flex flex-row md:flex-col gap-1 md:gap-2 overflow-x-auto md:overflow-x-visible py-1 md:py-2 scrollbar-hide">
@@ -29,4 +29,4 @@ const PlaylistSidebar = () => {
   );
 };
 
-export default PlaylistSidebar;
+export default StarredSidebar;
