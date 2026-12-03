@@ -146,18 +146,13 @@ export const FEATURED_PLAYLISTS = [
     channel: "IGITeam",
   },
   {
-    id: "PLb8oNKiUbnjHErP6Rs6_E-AdCsXBGa3lV",
-    name: "mohpa",
+    id: "PLb8oNKiUbnjEQDEsBvczvB6UBLy-npp3l",
+    name: "ipad-air-2-mouse-pen",
     channel: "IGITeam",
   },
   {
     id: "PLb8oNKiUbnjENZQ-1s0bBXGlQTh5GD0r7",
     name: "old_softwares",
-    channel: "IGITeam",
-  },
-  {
-    id: "PLb8oNKiUbnjEug75t5V8XUR26jmoyjEvs",
-    name: "openjkdf2",
     channel: "IGITeam",
   },
   {
