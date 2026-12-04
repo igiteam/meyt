@@ -5,7 +5,7 @@ import ChannelDetails from "./pages/ChannelDetails";
 import Search from "./pages/Search";
 import Error from "./pages/Error";
 import PlaylistDetails from "./pages/PlaylistDetails";
-// components
+// components --
 import Navbar from "./components/Navbar";
 
 // context provider
