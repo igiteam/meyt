@@ -8,7 +8,7 @@ import PlaylistDetails from "./pages/PlaylistDetails";
 // components --
 import Navbar from "./components/Navbar";
 
-// context provider
+// context provider -- this should work
 import { YoutubeContextProvider } from "./contexts/YoutubeContext";
 
 // react router dom
